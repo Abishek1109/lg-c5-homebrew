@@ -1,0 +1,11 @@
+{
+  "last_successful_validation_utc": "2026-12-19",
+  "packages": {
+    "org.csweb.tv": "1.1.0",
+    "youtube.leanback.v4": "0.8.5",
+    "com.limelight.webos": "1.6.36",
+    "com.aurora.gamestream": "1.6.0",
+    "org.moonfin.webos": "3.2.0",
+    "com.qoder.iptv": "1.1.62"
+  }
+}
