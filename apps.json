@@ -1,0 +1,80 @@
+[
+  {
+    "id": "org.csweb.tv",
+    "title": "CSWeb TV Slim",
+    "description": "Native CloudStream extension host. Use only content you are authorized to access. Slim downloads its runtime on first launch.",
+    "repo": "sostk/cloudstream-webos-native",
+    "tagPattern": "v?(\\d+\\.\\d+\\.\\d+)",
+    "asset": "org.csweb.tv_{version}_arm-slim.ipk",
+    "manifest": "org.csweb.tv.slim.manifest.json",
+    "type": "native",
+    "architecture": "arm",
+    "minimumVersion": "1.1.0",
+    "reviewAboveMajor": 1
+  },
+  {
+    "id": "youtube.leanback.v4",
+    "title": "YouTube AdFree (webOS 22+)",
+    "description": "NicholasBly's optimized build for recent LG televisions. Same package ID as the general version.",
+    "repo": "NicholasBly/youtube-webos",
+    "tagPattern": "v?(\\d+\\.\\d+\\.\\d+)",
+    "asset": "youtube.leanback.v4_{version}_all_webOS22+.ipk",
+    "icon": "https://raw.githubusercontent.com/NicholasBly/youtube-webos/main/assets/icon.png",
+    "type": "web",
+    "architecture": "all",
+    "minimumVersion": "0.8.5",
+    "reviewAboveMajor": 0
+  },
+  {
+    "id": "com.limelight.webos",
+    "title": "Moonlight",
+    "description": "Stream PC games from your Sunshine host. Start with 1080p or 1440p at 60 fps.",
+    "repo": "mariotaku/moonlight-tv",
+    "tagPattern": "v?(\\d+\\.\\d+\\.\\d+)",
+    "asset": "com.limelight.webos_{version}_arm.ipk",
+    "manifest": "com.limelight.webos.manifest.json",
+    "type": "native",
+    "architecture": "arm",
+    "minimumVersion": "1.6.36",
+    "reviewAboveMajor": 1
+  },
+  {
+    "id": "com.aurora.gamestream",
+    "title": "Aurora",
+    "description": "Independent Moonlight fork for OLED and recent webOS TVs; compare latency with Moonlight before choosing.",
+    "repo": "GuiDev1994/aurora-tv",
+    "tagPattern": "aurora-v(\\d+\\.\\d+\\.\\d+)",
+    "asset": "com.aurora.gamestream_{version}_arm.ipk",
+    "manifest": "com.aurora.gamestream.manifest.json",
+    "type": "native",
+    "architecture": "arm",
+    "minimumVersion": "1.6.0",
+    "reviewAboveMajor": 1
+  },
+  {
+    "id": "org.moonfin.webos",
+    "title": "Moonfin",
+    "description": "Alternative Jellyfin, Plex, Emby and Silo client. Connect only to your authorized media servers.",
+    "repo": "Moonfin-Client/Smart-TV",
+    "tagPattern": "v?(\\d+\\.\\d+\\.\\d+)",
+    "asset": "Moonfin_webOS_v{version}.ipk",
+    "manifest": "org.moonfin.webos.manifest.json",
+    "type": "web",
+    "architecture": "all",
+    "minimumVersion": "3.2.0",
+    "reviewAboveMajor": 3
+  },
+  {
+    "id": "com.qoder.iptv",
+    "title": "Qoder IPTV Player",
+    "description": "M3U and EPG player for legally obtained IPTV playlists. No channels included.",
+    "repo": "HCLGitHub/qoder-iptv",
+    "tagPattern": "v?(\\d+\\.\\d+\\.\\d+)",
+    "asset": "com.qoder.iptv_{version}_all.ipk",
+    "manifest": "com.qoder.iptv.manifest.json",
+    "type": "web",
+    "architecture": "all",
+    "minimumVersion": "1.1.62",
+    "reviewAboveMajor": 1
+  }
+]
