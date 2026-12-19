@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LG C5 Homebrew Catalog</title>
+<style>
+:root{color-scheme:dark;font:16px/1.6 system-ui;background:#111318;color:#eaeef4}
+body{max-width:760px;margin:6vh auto;padding:0 20px}
+a{color:#8cb7ff}li{margin:8px 0}
+code{overflow-wrap:anywhere;color:#b8d2fd}
+</style>
+<h1>LG C5 Homebrew Catalog</h1>
+<p>Curated stable releases for webOS TV 25. No root apps. Original developer IPKs only.</p>
+<p>Add <a href="apps.json">apps.json</a> in Homebrew Channel's repository settings.</p>
+<p><code id="url"></code></p>
+<p id="status">Loading validation status…</p>
+<ul id="apps"></ul>
+<script>
+document.querySelector('#url').textContent = new URL('apps.json', location.href).href;
+Promise.all([fetch('apps.json').then(r=>{if(!r.ok)throw Error();return r.json()}),fetch('status.json').then(r=>{if(!r.ok)throw Error();return r.json()})]).then(([feed,status])=>{
+document.querySelector('#status').textContent='Last successful validation (UTC): '+status.last_successful_validation_utc;
+for(const app of feed.packages){
+ const li=document.createElement('li');
+ const a=document.createElement('a');a.textContent=app.title;a.href=app.manifest.sourceUrl;
+ li.append(a,document.createTextNode(' — '+app.manifest.version));document.querySelector('#apps').append(li);
+}
+}).catch(()=>document.querySelector('#status').textContent='Catalog is unavailable; check the GitHub Actions workflow.');
+</script>
+</html>
