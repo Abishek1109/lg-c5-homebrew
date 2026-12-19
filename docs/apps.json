@@ -1,0 +1,136 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 6,
+    "maxPage": 1,
+    "itemsTotal": 6
+  },
+  "packages": [
+    {
+      "id": "org.csweb.tv",
+      "title": "CSWeb TV Slim",
+      "description": "Native CloudStream extension host. Use only content you are authorized to access. Slim downloads its runtime on first launch.",
+      "iconUri": "https://raw.githubusercontent.com/sostk/cloudstream-webos-native/b203efb3cb2c55eba5511bc637cf961d929b39c6/apps/csweb-tv/packaging/icons/largeIcon.png",
+      "manifest": {
+        "id": "org.csweb.tv",
+        "title": "CSWeb TV Slim",
+        "version": "1.1.0",
+        "type": "native",
+        "appDescription": "Native CloudStream extension host. Use only content you are authorized to access. Slim downloads its runtime on first launch.",
+        "sourceUrl": "https://github.com/sostk/cloudstream-webos-native",
+        "iconUri": "https://raw.githubusercontent.com/sostk/cloudstream-webos-native/b203efb3cb2c55eba5511bc637cf961d929b39c6/apps/csweb-tv/packaging/icons/largeIcon.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/sostk/cloudstream-webos-native/releases/download/v1.1.0/org.csweb.tv_1.1.0_arm-slim.ipk",
+        "ipkHash": {
+          "sha256": "5362354874675a37547bb4820ef891bcf289c50eb748090d00312dd8f051b306"
+        },
+        "ipkSize": 26834688
+      }
+    },
+    {
+      "id": "youtube.leanback.v4",
+      "title": "YouTube AdFree (webOS 22+)",
+      "description": "NicholasBly's optimized build for recent LG televisions. Same package ID as the general version.",
+      "iconUri": "https://raw.githubusercontent.com/NicholasBly/youtube-webos/main/assets/icon.png",
+      "manifest": {
+        "id": "youtube.leanback.v4",
+        "title": "YouTube AdFree (webOS 22+)",
+        "version": "0.8.5",
+        "type": "web",
+        "appDescription": "NicholasBly's optimized build for recent LG televisions. Same package ID as the general version.",
+        "sourceUrl": "https://github.com/NicholasBly/youtube-webos",
+        "iconUri": "https://raw.githubusercontent.com/NicholasBly/youtube-webos/main/assets/icon.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/NicholasBly/youtube-webos/releases/download/0.8.5/youtube.leanback.v4_0.8.5_all_webOS22%2B.ipk",
+        "ipkHash": {
+          "sha256": "fca8855b7155aceb1d930002a4dd11e49b67e509e97e63b9b6e6f8d348dad987"
+        },
+        "ipkSize": 111840
+      }
+    },
+    {
+      "id": "com.limelight.webos",
+      "title": "Moonlight",
+      "description": "Stream PC games from your Sunshine host. Start with 1080p or 1440p at 60 fps.",
+      "iconUri": "https://github.com/mariotaku/moonlight-tv/raw/main/deploy/webos/icon.png",
+      "manifest": {
+        "id": "com.limelight.webos",
+        "title": "Moonlight",
+        "version": "1.6.36",
+        "type": "native",
+        "appDescription": "Stream PC games from your Sunshine host. Start with 1080p or 1440p at 60 fps.",
+        "sourceUrl": "https://github.com/mariotaku/moonlight-tv",
+        "iconUri": "https://github.com/mariotaku/moonlight-tv/raw/main/deploy/webos/icon.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/mariotaku/moonlight-tv/releases/download/v1.6.36/com.limelight.webos_1.6.36_arm.ipk",
+        "ipkHash": {
+          "sha256": "74d9788be634b57fed0591e7e82c9e3d8856dc46d14d29998a481724299d8824"
+        },
+        "ipkSize": 1508072
+      }
+    },
+    {
+      "id": "com.aurora.gamestream",
+      "title": "Aurora",
+      "description": "Independent Moonlight fork for OLED and recent webOS TVs; compare latency with Moonlight before choosing.",
+      "iconUri": "https://raw.githubusercontent.com/GuiDev1994/aurora-tv/main/deploy/webos/icon.png",
+      "manifest": {
+        "id": "com.aurora.gamestream",
+        "title": "Aurora",
+        "version": "1.6.0",
+        "type": "native",
+        "appDescription": "Independent Moonlight fork for OLED and recent webOS TVs; compare latency with Moonlight before choosing.",
+        "sourceUrl": "https://github.com/GuiDev1994/aurora-tv",
+        "iconUri": "https://raw.githubusercontent.com/GuiDev1994/aurora-tv/main/deploy/webos/icon.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/GuiDev1994/aurora-tv/releases/download/aurora-v1.6.0/com.aurora.gamestream_1.6.0_arm.ipk",
+        "ipkHash": {
+          "sha256": "3a815acd2b4873470313708c191c3069a8e9a7dcab81a360822bb309fa8f146e"
+        },
+        "ipkSize": 2419724
+      }
+    },
+    {
+      "id": "org.moonfin.webos",
+      "title": "Moonfin",
+      "description": "Alternative Jellyfin, Plex, Emby and Silo client. Connect only to your authorized media servers.",
+      "iconUri": "https://raw.githubusercontent.com/Moonfin-Client/Smart-TV/main/packaging/webos/icon-130.png",
+      "manifest": {
+        "id": "org.moonfin.webos",
+        "title": "Moonfin",
+        "version": "3.2.0",
+        "type": "web",
+        "appDescription": "Alternative Jellyfin, Plex, Emby and Silo client. Connect only to your authorized media servers.",
+        "sourceUrl": "https://github.com/Moonfin-Client/Smart-TV",
+        "iconUri": "https://raw.githubusercontent.com/Moonfin-Client/Smart-TV/main/packaging/webos/icon-130.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/Moonfin-Client/Smart-TV/releases/download/3.2.0/Moonfin_webOS_v3.2.0.ipk",
+        "ipkHash": {
+          "sha256": "f5c077b70cb3090b90b9e1407e22ef7e75beec5e96ac344e99834ae4d3830ca2"
+        },
+        "ipkSize": 14479548
+      }
+    },
+    {
+      "id": "com.qoder.iptv",
+      "title": "Qoder IPTV Player",
+      "description": "M3U and EPG player for legally obtained IPTV playlists. No channels included.",
+      "iconUri": "https://raw.githubusercontent.com/HCLGitHub/qoder-iptv/main/docs/largeIcon.png",
+      "manifest": {
+        "id": "com.qoder.iptv",
+        "title": "Qoder IPTV Player",
+        "version": "1.1.62",
+        "type": "web",
+        "appDescription": "M3U and EPG player for legally obtained IPTV playlists. No channels included.",
+        "sourceUrl": "https://github.com/HCLGitHub/qoder-iptv",
+        "iconUri": "https://raw.githubusercontent.com/HCLGitHub/qoder-iptv/main/docs/largeIcon.png",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/HCLGitHub/qoder-iptv/releases/download/v1.1.62/com.qoder.iptv_1.1.62_all.ipk",
+        "ipkHash": {
+          "sha256": "9e128eedb92c9b4688e568ad9f7c5555e9cfa879334452d7941dec5c83cdb28a"
+        },
+        "ipkSize": 306598
+      }
+    }
+  ]
+}
