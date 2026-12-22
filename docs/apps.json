@@ -77,17 +77,17 @@
       "manifest": {
         "id": "com.aurora.gamestream",
         "title": "Aurora",
-        "version": "1.6.0",
+        "version": "1.7.0",
         "type": "native",
         "appDescription": "Independent Moonlight fork for OLED and recent webOS TVs; compare latency with Moonlight before choosing.",
         "sourceUrl": "https://github.com/GuiDev1994/aurora-tv",
         "iconUri": "https://raw.githubusercontent.com/GuiDev1994/aurora-tv/main/deploy/webos/icon.png",
         "rootRequired": false,
-        "ipkUrl": "https://github.com/GuiDev1994/aurora-tv/releases/download/aurora-v1.6.0/com.aurora.gamestream_1.6.0_arm.ipk",
+        "ipkUrl": "https://github.com/GuiDev1994/aurora-tv/releases/download/aurora-v1.7.0/com.aurora.gamestream_1.7.0_arm.ipk",
         "ipkHash": {
-          "sha256": "3a815acd2b4873470313708c191c3069a8e9a7dcab81a360822bb309fa8f146e"
+          "sha256": "18843a26f78a4874f60436ed562c8fe3eb320d402be1586b6cab6bff723ef242"
         },
-        "ipkSize": 2419724
+        "ipkSize": 2529728
       }
     },
     {
